@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CRM Dashboard</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #e6f2ff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      width: 80%;
+      max-width: 600px;
+      background: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      padding: 30px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #6aa9ff;
+    }
+
+    .fake-dashboard {
+      margin-top: 20px;
+    }
+
+    .box {
+      background: #d9ecff;
+      border-radius: 12px;
+      padding: 15px;
+      margin: 10px 0;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .box:hover {
+      background: #c2e0ff;
+    }
+
+    #birthday {
+      display: none;
+      margin-top: 30px;
+      animation: fadeIn 1s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    .cake {
+      font-size: 60px;
+    }
+
+    .message {
+      font-size: 24px;
+      color: #4d94ff;
+      margin-top: 10px;
+    }
+
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>CRM Performance Dashboard</h1>
+
+  <div class="fake-dashboard">
+    <div class="box" onclick="showBirthday()">
+       Customer Retention Rate: 92%
+    </div>
+    <div class="box" onclick="showBirthday()">
+       Sales Growth: +18%
+    </div>
+    <div class="box" onclick="showBirthday()">
+       Client Engagement Score: High
+    </div>
+  </div>
+
+  <div id="birthday">
+    <div class="cake">🎂</div>
+    <div class="message">Happy Birthday Changgg iuuu !!! 💙</div>
+  </div>
+</div>
+
+<script>
+  function showBirthday() {
+    document.getElementById("birthday").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
